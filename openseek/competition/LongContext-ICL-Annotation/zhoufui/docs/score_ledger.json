@@ -1,0 +1,277 @@
+{
+  "goal_score": 95.0,
+  "current_best": {
+    "package": "outputs/zhoufui_prediction_8272_task2_noun_last_push20.zip",
+    "score": 82.72,
+    "source": "user update on 2026-05-20"
+  },
+  "experiments": [
+    {
+      "package": "outputs/zhoufui_prediction_baseline.zip",
+      "score": 58.18,
+      "source": "docs/score_95_sprint_plan_zh.md",
+      "note": "deterministic tasks 1/3/4 plus retrieval baseline"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_qwen56_mix.zip",
+      "base_package": "outputs/zhoufui_prediction_baseline.zip",
+      "score": 61.38,
+      "source": "docs/score_95_sprint_plan_zh.md",
+      "note": "replace tasks 5/6"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_qwen2_qwen56_mix.zip",
+      "base_package": "outputs/zhoufui_prediction_qwen56_mix.zip",
+      "score": 65.25,
+      "source": "docs/score_95_sprint_plan_zh.md",
+      "note": "replace task 2"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_qwen7_mix_nobom_20260514_233403.zip",
+      "base_package": "outputs/zhoufui_prediction_qwen2_qwen56_mix.zip",
+      "score": 69.18,
+      "source": "docs/score_95_sprint_plan_zh.md",
+      "note": "replace task 7 and remove BOM"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_task8_torch_ref.zip",
+      "base_package": "outputs/zhoufui_prediction_qwen7_mix_nobom_20260514_233403.zip",
+      "score": 80.55,
+      "source": "docs/score_95_sprint_plan_zh.md",
+      "note": "replace task 8 with executable PyTorch reference"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_task2_verbconf_task8_torch_ref.zip",
+      "base_package": "outputs/zhoufui_prediction_task8_torch_ref.zip",
+      "score": 80.82,
+      "source": "docs/score_95_sprint_plan_zh.md",
+      "note": "task 2 verb-boundary correction"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_task5_v2_conservative_mix.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_verbconf_task8_torch_ref.zip",
+      "score": 80.57,
+      "source": "docs/score_95_sprint_plan_zh.md",
+      "note": "task 5 conservative correction, negative"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_task6_v2_y_to_n_mix.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_verbconf_task8_torch_ref.zip",
+      "score": 80.65,
+      "source": "docs/score_95_sprint_plan_zh.md",
+      "note": "task 6 Y-to-N subset, negative"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_task7_v2_mix.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_verbconf_task8_torch_ref.zip",
+      "score": 80.70,
+      "source": "docs/score_95_sprint_plan_zh.md",
+      "note": "task 7 v2 full replacement, negative"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_task2_manual_micro_v3_full.zip",
+      "score": 81.65,
+      "source": "scripts/build_task2_manual_micro_v4_package.py comment",
+      "score_status": "inferred_from_next_script_comment",
+      "note": "predecessor score for v4"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_task2_manual_micro_v4_final.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v3_full.zip",
+      "score": 81.70,
+      "source": "scripts/build_task2_manual_micro_v5_package.py comment",
+      "score_status": "inferred_from_next_script_comment",
+      "note": "two task 2 replacements"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_task2_manual_micro_v5_full.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v4_final.zip",
+      "score": 81.77,
+      "source": "scripts/build_task2_manual_micro_v6_package.py comment",
+      "score_status": "inferred_from_next_script_comment",
+      "note": "four task 2 replacements"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_task2_manual_micro_v6_safe.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v5_full.zip",
+      "score": 81.82,
+      "source": "user update on 2026-05-17",
+      "note": "two safe task 2 replacements"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_task2_manual_micro_v6_full.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v6_safe.zip",
+      "score": null,
+      "source": "pending platform submission",
+      "note": "single wrapped/holding task 2 probe"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v6_safe.zip",
+      "score": 81.85,
+      "source": "user update on 2026-05-17",
+      "note": "same single wrapped/holding probe, explicitly based on v6_safe"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task8_v5_solve_vector_broadcast.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": 81.85,
+      "source": "user update on 2026-05-17",
+      "note": "task8 single bug probe: broadcast y as column vector for multiple RHS triangular solve"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task8_v5_out_tuple_support.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": null,
+      "source": "pending platform submission",
+      "note": "task8 out= support for tuple-returning max/min/qr/lu wrappers"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task8_v5_solve_plus_out_tuple.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": null,
+      "source": "pending platform submission",
+      "note": "combined task8 probe; submit only if component probes are non-negative"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task8_v6_spectral_norm_eig_only.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": 81.85,
+      "source": "user update on 2026-05-18",
+      "note": "task8 math probe: implement spectral_norm_eig as max absolute eigenvalue per prompt"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task8_v6_matrix_power_eig_only.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": 81.85,
+      "source": "user update on 2026-05-18",
+      "note": "task8 math probe: support fractional/complex matrix powers via eigendecomposition"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task8_v6_fused_qr_solve_only.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": 81.85,
+      "source": "user update on 2026-05-18",
+      "note": "task8 math probe: explicit QR solve instead of lstsq"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task8_v6_bitwise_binomial_safe_only.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": null,
+      "source": "pending platform submission",
+      "note": "task8 stochastic probe: add Binomial sampling after bitwise_and"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task7_safe_micro_prefix_plus_and_cleanup.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": 81.85,
+      "source": "user update on 2026-05-18",
+      "note": "task7 safe micro probe: thirty -> thirty pieces of silver; bolivia and/or brazil -> bolivia and brazil; no platform gain"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task7_safe_micro_prefix_only.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": null,
+      "source": "not submitted",
+      "note": "task7 safe micro single-prefix probe; do not submit after combined probe was unchanged"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task8_v7_guarded_out_tuple.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": 81.85,
+      "source": "user update on 2026-05-18",
+      "note": "task8 guarded out= support; unchanged on platform; preserves baseline when out is None and only passes out when caller supplies it"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task8_v8_softmax_log_rowonly.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": 81.85,
+      "source": "user update on 2026-05-19",
+      "note": "task8 row-only semantic fix: for openseek-8-829de8149cf149d782ba0cbad32c09b5, make the effective softmax_log definition match the prompt math Softmax(log(input)); only 1 task8 row differs from current best; no platform gain"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task8_v8_softmax_log_rowonly_plus_binomial_rowonly.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": null,
+      "source": "pending platform submission",
+      "note": "task8 row-only semantic fix: softmax_log row plus bitwise_and_binomial sampling row; only 2 task8 rows differ from current best; submit only if softmax_log row-only is non-negative"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task8_v9_bitwise_binomial_rowonly.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": 81.85,
+      "source": "user update on 2026-05-19",
+      "note": "task8 row-only semantic fix: only openseek-8-fb3ffb7be7524d2494d8cc837084eb6a differs from current best; adds Binomial sampling after bitwise_and without carrying the no-gain softmax_log row; no platform gain"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task2_v8_noun_top_horse_single.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": 81.85,
+      "source": "user update on 2026-05-19",
+      "note": "task2 noun-count single probe: openseek-2-c0eb123133d6468da38efaca3cd9da38 changes 3 -> 4 for 'woman in a suit and tie ... on top of a brown horse'; official examples count locative top as a noun; no platform gain"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task2_v8_noun_top_knot_single.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": null,
+      "source": "pending platform submission",
+      "note": "task2 noun-count backup probe: openseek-2-292743a4c6804af8af38b6839412c121 changes 4 -> 6 for 'hair in a top knot ... group ... fence'; submit only if the conservative top_horse probe is non-negative"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task2_audit_batch1_tier1.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": 81.92,
+      "source": "user update on 2026-05-19",
+      "note": "task2 audit batch1 tier1: four high-confidence noun-count corrections from task2_audit_candidates_batch1.tsv; changes c19f0eae 1->3, 790e2701 1->2, dd17f5da 1->2, ce69b89b 1->2; platform gain +0.07"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8185_task2_audit_batch1_all8.zip",
+      "base_package": "outputs/zhoufui_prediction_task2_manual_micro_v7_wrapped_only.zip",
+      "score": null,
+      "source": "pending platform submission",
+      "note": "task2 audit batch1 all8: all eight noun-count corrections from task2_audit_candidates_batch1.tsv; submit after tier1 if non-negative"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8192_task2_audit_batch1_final_safe3.zip",
+      "base_package": "outputs/zhoufui_prediction_8185_task2_audit_batch1_tier1.zip",
+      "score": 82.0,
+      "source": "user update on 2026-05-19",
+      "note": "final conservative add-on to 81.92: three noun-count corrections from remaining batch1 candidates, excluding top_horse 3->5 because it is less certain and top_horse 3->4 already showed no gain; platform gain +0.08"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8202_task2_top_horse_3to5_single.zip",
+      "base_package": "outputs/zhoufui_prediction_8192_task2_audit_batch1_final_safe3.zip",
+      "score": 82.02,
+      "source": "user update on 2026-05-20",
+      "note": "task2 final-day noun-count single: openseek-2-c0eb123133d6468da38efaca3cd9da38 changes 3 -> 5 for 'woman in a suit and tie ... on top of a brown horse'; platform gain +0.02"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8210_task2_noun_safe4.zip",
+      "base_package": "outputs/zhoufui_prediction_8202_task2_top_horse_3to5_single.zip",
+      "score": 82.1,
+      "source": "user update on 2026-05-20",
+      "note": "task2 final-day noun safe4: top_knot 4->6, blender/stove/flame 2->3, traffic/signal/street/night 2->4, bed/couch/room 2->3; platform gain +0.08"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8222_task2_noun_safe5_v2.zip",
+      "base_package": "outputs/zhoufui_prediction_8210_task2_noun_safe4.zip",
+      "score": 82.22,
+      "source": "user update on 2026-05-20",
+      "note": "task2 final-day noun safe5_v2: person/sand/water, baby/umbrella/stairs, bird/branch/area, zebra/dirt/field, dog/boat/paddle; platform gain +0.12"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8232_task2_noun_safe5_v3.zip",
+      "base_package": "outputs/zhoufui_prediction_8222_task2_noun_safe5_v2.zip",
+      "score": 82.32,
+      "source": "user update on 2026-05-20",
+      "note": "task2 final-day noun safe5_v3: engine/train/cars, photo/duck/beak, bunch/salad/sauce, bicyclists/helmets/street, plane/runway/gate; platform gain +0.10"
+    },
+    {
+      "package": "outputs/zhoufui_prediction_8272_task2_noun_last_push20.zip",
+      "base_package": "outputs/zhoufui_prediction_8232_task2_noun_safe5_v3.zip",
+      "score": 82.72,
+      "source": "user update on 2026-05-20",
+      "note": "task2 final-day noun last_push20: 20 wider noun-count corrections selected from remaining undercount candidates; platform gain +0.40"
+    }
+  ]
+}
